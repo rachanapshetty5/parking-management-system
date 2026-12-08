@@ -5,6 +5,7 @@
   "scripts": {
   "start": "node server.js",
   "test": "jest --runInBand",
+  "db:setup": "node scripts/apply-schema.js",
   "db:test:setup": "node scripts/apply-schema.js parking_test_db"
 },
   "keywords": [],
